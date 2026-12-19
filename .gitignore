@@ -1,2 +1,6 @@
-"t.txt" 
-"game.db" 
+t.txt
+game.db
+*.db
+__pycache__/
+*.pyc
+.env
